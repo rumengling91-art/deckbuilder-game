@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Deck — a roguelike deckbuilder</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud">
+    <div class="brand">🔥 EMBERFALL DECK</div>
+    <div class="hud-stats">
+      <span id="hud-hp" title="Health">❤️ 72/72</span>
+      <span id="hud-gold" title="Gold">🪙 99</span>
+      <span id="hud-floor" title="Floor">🗺️ Floor 1</span>
+      <span id="hud-deck" title="Deck size">🂠 Deck 10</span>
+      <span id="hud-relics" title="Relics"></span>
+      <button id="btn-mute" title="Mute (M)">🔊</button>
+    </div>
+  </header>
+  <main id="stage"></main>
+  <footer id="hint">Click a card to play it · End Turn when ready · M mute · R new run</footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
